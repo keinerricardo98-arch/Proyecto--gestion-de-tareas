@@ -1,4 +1,4 @@
-package com.taskmanager.task_management_system;
+package com.taskmanager;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
@@ -6,8 +6,8 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class TaskManagementSystemApplication {
 
-	public static void main(String[] args) {
-		SpringApplication.run(TaskManagementSystemApplication.class, args);
-	}
+    public static void main(String[] args) {
+        SpringApplication.run(TaskManagementSystemApplication.class, args);
+    }
 
 }
